@@ -1,0 +1,166 @@
+nav{
+ background-color: rgb(237, 237, 174);
+ height: 200px;
+ width: 100%;
+}
+ nav h3
+{
+    font-size: 30px;
+}
+nav p
+{
+    font-size: 20px;
+    color: gray;
+}
+.left{
+   
+   padding-left: 20px;
+     display: inline-block;
+ 
+}
+
+.search 
+{
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid black;
+    padding-left: 10px;
+    background-color: white;
+   
+}
+input
+{
+   outline: none;
+   height: 95%;
+    border: none;
+   width: 80%;
+    
+}
+.search i
+{
+    color: gray;
+    padding-left: 10px;
+    
+    
+}
+.right
+{
+    
+    gap: 20px;
+    font-size: 25px;
+    padding: 20px;
+    display: inline-block;
+    float: right;
+    margin-top: 50px;
+    
+}
+.right img
+{
+    width: 150px;
+    height: 100px;
+   
+}
+main
+{
+    margin: 30px;
+}
+main span
+{
+    font-size: 20px;
+
+}
+.main-left
+{
+   
+   display: inline;
+}
+.main-right
+{
+    display: inline;
+    margin-top: 20px;
+    float: right;
+}
+select
+{
+    
+    border-radius: 5px;
+    border: 1px solid black;
+    outline: none;
+    font-size: 20px;
+}
+.main-product{
+    margin-top: 10px;
+    margin-left: 90px;
+    padding: 10px;
+}
+
+.product{
+    width: 300px;
+    height: 450px;
+    border: 2px solid grey;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 10px;
+    vertical-align: top;
+}
+.sale p{
+    height: 25px;
+    width: 50px;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 15px;
+}
+.color{
+    background-color: red;
+    color: white;
+}
+.bg{
+    background-color: green;
+    color: white;
+}
+.img{
+    height: 180px;
+    width: 200px;
+    margin-left: 50px;
+}
+.img img{
+    height: 100%;
+    width: 100%;
+}
+.snacks{
+    margin-left: 15px;
+}
+.snacks p{
+    color: grey;
+}
+.name{
+    font-size: 20px;
+    margin-left: 15px;
+}
+.rating{
+    margin-left: 15px;
+}
+.rating span{
+    color: grey;
+}
+.price{
+    margin-top: 15px;
+    margin-left: 15px;
+    display: inline-block;
+}
+.price p{
+    display: inline;
+
+}
+.add{
+    display: inline;
+    margin-left: 100px;
+}
+.add button{
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(10, 109, 66);
+    color: white;
+}
